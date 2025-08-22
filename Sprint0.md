@@ -36,10 +36,9 @@
 
 ---
 
-## 📌 Notas adicionales
+## Notas adicionales
 - Se acordó mantener comunicación fluida vía WhatsApp / Discord.
 - Se documentarán avances y bloqueos en la wiki del proyecto.
-- Próximo Sprint Planning: [Fecha estimada]._
 
 ---
 
