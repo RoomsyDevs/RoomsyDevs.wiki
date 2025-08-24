@@ -65,4 +65,22 @@ Diariamente, se debaten por whatsapp interno los problemas que vayan surgiendo.
 - Molina, Nadia Gimena  
 
 ### Tabla Individual Daily Scrum
-(insertar tablas cuando estén listas)
+
+## Daily Scrum - Griselda Aguirre
+
+| Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
+|-------|-----------------|----------------|---------------------------|
+| 13    |                 | 5.30 a 6pm Reunión grupal por Meet para coordinar proyecto. | No |
+| 14    |                 |                | No |
+| 15    |                 |                | No |
+| 16    |                 |                | No |
+| 17    |                 |                | No |
+| 18    |                 |                | No |
+| 19    |                 |                | No |
+| 20    | Revisión Grupal por Meet de documento IEEE 830 y revisión de tareas faltantes. |                | No |
+| 21    | Organización de entidades y relaciones para el Diagrama de clases. | Completar el Diagrama de Clases para subir al Drive compartido. Ajustar detalles en el diagrama según la guía de UML. | No |
+| 22    | Diseño de diagrama. Cambios en GitHub. | Rehacer el README en la rama correcta. Subir nuevamente los cambios corregidos a GitHub. | Trabajé sobre la rama equivocada. |
+| 23    | Organicé los pasos para rehacer mi README en la rama correcta. | Subir a la carpeta documentos el archivo de diagrama de clases. Revisar si el Diagrama necesita ajustes. Reunión grupal. | No |
+| 24    |                 |                | No |
+
+---
