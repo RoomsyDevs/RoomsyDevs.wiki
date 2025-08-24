@@ -137,9 +137,19 @@ Daily Scrum - Martín Ignacio Bentivoglio
 
 ### Daily Scrum - Agustina Alonzo
 
-Agustina Alonzo | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-¿Qué hice ayer? |   |   |   |   |   |   |   |   | Revision de IEEE. Repaso diagramas. | Diseño de diagrama y cambios en github. | Cree correctamente rama readme. Revise diagrama. | Reunion grupal y crear rama diagrama.
-¿Qué haré hoy? |   | 5.30 a 6pm Reunión grupal por meet para coordinar proyecto. |   |   |   |   | Autenticacion de doble factor GITHUB | Revisión Grupal por meet de documento IEEE 830 y revisión de tareas faltantes. Repasar diagramas UML | Diseñar diagrama de clases UML. Puesta en comun y repensar el diagrama. Añadir cambios al readme y crear pull request. | Revisar diagrama. Volver a crear rama readme, hubo un error. Crear rama diagrama. | Reunion grupal. Crear rama diagrama. | Actualizar WIKI.
-¿Tengo algún impedimento? | No | No | No | No | No | No | No | No | No | me falto utilizar un comando en github. | No | No
+| Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
+|---|---|---|---|
+| 13 | | 5.30 a 6pm Reunión grupal por meet para coordinar proyecto. | No |
+| 14 | | | No |
+| 15 | | | No |
+| 16 | | | No |
+| 17 | | | No |
+| 18 | | | No |
+| 19 | | Autenticacion de doble factor GITHUB | No |
+| 20 | | Revisión Grupal por meet de documento IEEE 830 y revisión de tareas faltantes. Repasar diagramas | No |
+| 21 | Revision de IEEE. Repaso diagramas.| Diseñar diagrama de clases UML. Puesta en comun y repensar el diagrama. Añadir cambios al readme y crear pull request. | No |
+| 22 | Diseño de diagrama y cambios en github. | Revisar diagrama. Volver a crear rama readme, hubo un error. Crear rama diagrama. | me falto utilizar un comando en github.|
+| 23 | Cree correctamente rama readme. Revise diagrama. | Reunion grupal. Crear rama diagrama.| No |
+| 24 | Reunion grupal y crear rama diagrama.| Actualizar WIKI. | No |
+
 
