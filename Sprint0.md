@@ -98,7 +98,7 @@ Diariamente, se debaten por whatsapp interno los problemas que vayan surgiendo.
 | 21    | Revisión Grupal IEEE 830 y asignación de tareas. Creación rama feature/readme y personal + actualización de archivo | Organización general de IEEE 830. Agregar índice, resúmen, introducción, ficha del documento y Sprint 0. Añadir referencias y cuadro de abreviaturas. | No |
 | 22    | Organización general de IEEE 830. | Subir pdf del IEEE830 a rama feature/ieee830. Documentar en wiki. | Cree rama feature/ieee830, dio error,  la eliminé.  |
 | 23    | Subi docu IEEE 830. RoomsyDevs a la rama feature/ieee830. Documentacion en la wiki. | Reunión grupal. | No |
-| 24    | Reunión grupal. | Corrección de IEEE 830. Se volvió a subir pdf a la rama IEEE 830. Fusión de ramas | Tuvimos varios problemas con la fusión de algunas de las ramas |
+| 24    | Reunión grupal. | Corrección de IEEE 830. Se volvió a subir pdf a la rama IEEE 830. Fusión de ramas. Eliminar ramas | Tuvimos varios problemas con la fusión de algunas de las ramas, pero todo solucionado :) |
 ---
 
 ### Daily Scrum - Martín Ignacio Bentivoglio
