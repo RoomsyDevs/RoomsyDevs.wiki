@@ -135,7 +135,7 @@ Daily Scrum - Martín Ignacio Bentivoglio
 | 23 | | Reunion grupal meet para pulir ultimos detalles del proyecto, subir en la carpeta de documento parte del archivo DER. | No |
 | 24 | | | No |
 
-
+### Daily Scrum - Agustina Alonzo
 
 Agustina Alonzo | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
