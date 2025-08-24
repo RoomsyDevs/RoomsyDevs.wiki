@@ -80,12 +80,13 @@ Diariamente, se debaten por whatsapp interno los problemas que vayan surgiendo.
 | 22    | Diseño de diagrama. Cambios en GitHub. | Rehacer el README en la rama correcta. Subir nuevamente los cambios corregidos a GitHub. | Trabajé sobre la rama equivocada. |
 | 23    | Organicé los pasos para rehacer mi README en la rama correcta. | Subir a la carpeta documentos el archivo de diagrama de clases. Revisar si el Diagrama necesita ajustes. Reunión grupal. | No |
 | 24    |                 |                | No |
+---
 
 ### Daily Scrum - María Florencia Lorenzati
 
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |-------|-----------------|----------------|---------------------------|
-| 11    | 11/08 creé archivo README.md para inicializar el repositorio y habilitar la rama main. Creación de rama personal. |                | No |
+| 11    |                 | Creé archivo README.md para inicializar el repositorio y habilitar la rama main. Creación de rama personal. | No |
 | 13    |                 | Actualización del README. | No |
 | 14    |                 | 5.30 a 6pm Reunión grupal por meet para coordinar proyecto. Crear archivo IEEE 830. Agregar RF, RNF, Historias de usuario. | No |
 | 15    | Cree el archivo IEEE 830. Agregué RF, RNF, Historias de usuario. | Actualización de README con nombre de integrante. | No |
@@ -98,6 +99,7 @@ Diariamente, se debaten por whatsapp interno los problemas que vayan surgiendo.
 | 22    | Organización general de IEEE 830. | Subir pdf del IEEE830 a rama feature/ieee830. Documentar en wiki. | Cree rama feature/ieee830, dio error,  la eliminé.  |
 | 23    | Subi docu IEEE 830. RoomsyDevs a la rama feature/ieee830. Documentacion en la wiki. | Reunión grupal. | No |
 | 24    |                 |                 | No |
+---
 
 Daily Scrum - Martín Ignacio Bentivoglio
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
@@ -114,3 +116,4 @@ Daily Scrum - Martín Ignacio Bentivoglio
 | 22    | Organización general de IEEE 830. Agregar índice, resúmen, introducción, ficha del documento y Sprint 0. Añadir referencias y cuadro de abreviaturas. Creación de la Wiki. Creaciónde project Kanban, milestone, issues y asignación de issues. | Creación rama feature/ieee830. Documentar en wiki. Reunión grupal. Creación de carpeta documentos en rama ieee830. | No |
 | 23    | Creación rama feature/ieee830. Documentar en wiki. Reunión grupal. Creación de carpeta documentos en rama ieee830. | -Reunion grupal | No |
 | 24    |                 |                | No |
+---
