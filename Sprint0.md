@@ -66,7 +66,7 @@ Diariamente, se debaten por whatsapp interno los problemas que vayan surgiendo.
 
 ### Tabla Individual Daily Scrum
 
-## Daily Scrum - Griselda Aguirre
+### Daily Scrum - Griselda Aguirre
 
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |-------|-----------------|----------------|---------------------------|
