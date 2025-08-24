@@ -1,4 +1,3 @@
-    
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |---|---|---|---|
 | 13 | | 5.30 a 6pm Reunión grupal por meet para coordinar proyecto. | No |
@@ -13,5 +12,3 @@
 | 22 | | Reunion grupal meet y Completar el DER ultimos detalles, creacion del readme posibles funcionalidades futuro guardar cambios del mismo. | No |
 | 23 | | Reunion grupal meet para pulir ultimos detalles del proyecto, subir en la carpeta de documento parte del archivo DER. | No |
 | 24 | | | No |
-
-  
