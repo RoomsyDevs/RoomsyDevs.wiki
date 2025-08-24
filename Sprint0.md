@@ -81,13 +81,11 @@ Diariamente, se debaten por whatsapp interno los problemas que vayan surgiendo.
 | 23    | Organicé los pasos para rehacer mi README en la rama correcta. | Subir a la carpeta documentos el archivo de diagrama de clases. Revisar si el Diagrama necesita ajustes. Reunión grupal. | No |
 | 24    |                 |                | No |
 
----
-### Daily Scrum - María Florencia Lorenzati
 ### Daily Scrum - María Florencia Lorenzati
 
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |-------|-----------------|----------------|---------------------------|
-| 11    |                 |                | No |
+| 11    | 11/08 creé archivo README.md para inicializar el repositorio y habilitar la rama main. Creación de rama personal. |                | No |
 | 13    |                 | Actualización del README. | No |
 | 14    |                 | 5.30 a 6pm Reunión grupal por meet para coordinar proyecto. Crear archivo IEEE 830. Agregar RF, RNF, Historias de usuario. | No |
 | 15    | Cree el archivo IEEE 830. Agregué RF, RNF, Historias de usuario. | Actualización de README con nombre de integrante. | No |
@@ -96,7 +94,7 @@ Diariamente, se debaten por whatsapp interno los problemas que vayan surgiendo.
 | 18    |                 |                | No |
 | 19    |                 |                | No |
 | 20    |                 | Revisión Grupal por meet de documento IEEE 830 y revisión de tareas faltantes. Crear rama feature/readme y feature/readme-florencialorenzati. Actualizar de archivo readme (descripción) | No |
-| 21    | Revisión Grupal IEEE 830 y asignación de tareas. Creación rama feature/readme y personal + actualización de archivo | Subir pdf del IEEE830 a rama feature/ieee830. Documentar en wiki. | No |
-| 22    | Organización general de IEEE 830. | Subida de cambios a GitHub. | Cree rama feature/ieee830, dio error,  la eliminé.  |
-| 23    | Subi docu IEEE 830. RoomsyDevs a la rama feature/ieee830. Documentacion en la wiki. | Revisión final de documentación. | No |
-| 24    | Revisión final de documentación. | Organización de carpetas y archivos. | No |
+| 21    | Revisión Grupal IEEE 830 y asignación de tareas. Creación rama feature/readme y personal + actualización de archivo | Organización general de IEEE 830. Agregar índice, resúmen, introducción, ficha del documento y Sprint 0. Añadir referencias y cuadro de abreviaturas. | No |
+| 22    | Organización general de IEEE 830. | Subir pdf del IEEE830 a rama feature/ieee830. Documentar en wiki. | Cree rama feature/ieee830, dio error,  la eliminé.  |
+| 23    | Subi docu IEEE 830. RoomsyDevs a la rama feature/ieee830. Documentacion en la wiki. | Reunión grupal. | No |
+| 24    |                 |                 | No |
