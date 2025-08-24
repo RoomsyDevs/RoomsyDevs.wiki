@@ -64,8 +64,6 @@ Diariamente, se debaten por whatsapp interno los problemas que vayan surgiendo.
 - Martinez, Desiree Sofia  
 - Molina, Nadia Gimena  
 
-### Tabla Individual Daily Scrum
-
 ### Daily Scrum - Griselda Aguirre
 
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
@@ -84,3 +82,21 @@ Diariamente, se debaten por whatsapp interno los problemas que vayan surgiendo.
 | 24    |                 |                | No |
 
 ---
+### Daily Scrum - María Florencia Lorenzati
+### Daily Scrum - María Florencia Lorenzati
+
+| Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
+|-------|-----------------|----------------|---------------------------|
+| 11    |                 |                | No |
+| 13    |                 | Actualización del README. | No |
+| 14    |                 | 5.30 a 6pm Reunión grupal por meet para coordinar proyecto. Crear archivo IEEE 830. Agregar RF, RNF, Historias de usuario. | No |
+| 15    | Cree el archivo IEEE 830. Agregué RF, RNF, Historias de usuario. | Actualización de README con nombre de integrante. | No |
+| 16    | Actualización de README con nombre de integrante. |                | No |
+| 17    |                 |                | No |
+| 18    |                 |                | No |
+| 19    |                 |                | No |
+| 20    |                 | Revisión Grupal por meet de documento IEEE 830 y revisión de tareas faltantes. Crear rama feature/readme y feature/readme-florencialorenzati. Actualizar de archivo readme (descripción) | No |
+| 21    | Revisión Grupal IEEE 830 y asignación de tareas. Creación rama feature/readme y personal + actualización de archivo | Subir pdf del IEEE830 a rama feature/ieee830. Documentar en wiki. | No |
+| 22    | Organización general de IEEE 830. | Subida de cambios a GitHub. | Cree rama feature/ieee830, dio error,  la eliminé.  |
+| 23    | Subi docu IEEE 830. RoomsyDevs a la rama feature/ieee830. Documentacion en la wiki. | Revisión final de documentación. | No |
+| 24    | Revisión final de documentación. | Organización de carpetas y archivos. | No |
