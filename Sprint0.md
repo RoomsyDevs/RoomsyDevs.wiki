@@ -101,7 +101,7 @@ Diariamente, se debaten por whatsapp interno los problemas que vayan surgiendo.
 | 24    |                 |                 | No |
 ---
 
-Daily Scrum - Martín Ignacio Bentivoglio
+### Daily Scrum - Martín Ignacio Bentivoglio
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |-------|-----------------|----------------|---------------------------|
 | 13    |                 | 11/08 Creación de repositorio "RoomsyDevs. Creación de rama Develop. Creación de Rama Personal feature/readme. Se agrega nombre en README | No |
