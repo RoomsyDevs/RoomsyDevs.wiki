@@ -115,7 +115,7 @@ Diariamente, se debaten por whatsapp interno los problemas que vayan surgiendo.
 | 21    | Revisión Grupal IEEE 830 y asignación de tareas. Creación rama feature/readme y personal + actualización de archivo | Organización general de IEEE 830. Agregar índice, resúmen, introducción, ficha del documento y Sprint 0. Añadir referencias y cuadro de abreviaturas. Creación de la Wiki. Creaciónde project Kanban, milestone, issues y asignación de issues. | No |
 | 22    | Organización general de IEEE 830. Agregar índice, resúmen, introducción, ficha del documento y Sprint 0. Añadir referencias y cuadro de abreviaturas. Creación de la Wiki. Creaciónde project Kanban, milestone, issues y asignación de issues. | Creación rama feature/ieee830. Documentar en wiki. Reunión grupal. Creación de carpeta documentos en rama ieee830. | No |
 | 23    | Creación rama feature/ieee830. Documentar en wiki. Reunión grupal. Creación de carpeta documentos en rama ieee830. | -Reunion grupal | No |
-| 24    |                 |                | No |
+| 24    |                 | Fusión de ramas, corrección de IEEE 830. | No |
 ---
 
 ### Daily Scrum - Sofia Desiree Martinez
