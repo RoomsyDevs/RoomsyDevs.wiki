@@ -4,7 +4,7 @@
 
 - **Repositorio principal**: [link](https://github.com/RoomsyDevs/RoomsyDevs)
 - **Project Kanban**: [link](https://github.com/orgs/RoomsyDevs/projects/5)
-- **Video explicativo**: [link] (https://drive.google.com/file/d/1AM3-2ti4to_-Sdwp9eSPU67Pt45wpmBr/view?usp=drive_link)
+- **Video explicativo**: [link](https://drive.google.com/file/d/1AM3-2ti4to_-Sdwp9eSPU67Pt45wpmBr/view?usp=drive_link)
 
 ## Documentación técnica
 
