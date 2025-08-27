@@ -11,7 +11,6 @@
 - Bentivoglio, Ignacio Martín *(Scrum Master)*  
 - Lorenzati, María Florencia  
 - Martinez, Desiree Sofia  
-- Molina, Nadia Gimena  
 
 ### Resumen de la reunión
 ## Actividades realizadas
